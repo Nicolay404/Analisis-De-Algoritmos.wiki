@@ -52,7 +52,36 @@ Output o salida: Son los resultados obtenidos luego del proceso
 
 La algoritmia es la disciplina que estudia los algoritmos, enfocándose en su diseño, análisis y aplicación. Es el campo que explora cómo crear procedimientos eficientes para resolver problemas, siendo fundamental en ciencias de la computación.
 
+![image](https://github.com/user-attachments/assets/9020c530-f3e6-4f66-a0d6-f31eaa4123db)
 
+***
+
+# ANALISIS DE ALGORITMOS
+
+El análisis de algoritmos, término acuñado por Donald Knuth, busca determinar la complejidad computacional de un algoritmo, estimando recursos como tiempo (complejidad temporal) y almacenamiento (complejidad espacial). La complejidad temporal relaciona el tamaño de la entrada con los pasos realizados, mientras que la espacial mide ubicaciones de almacenamiento usadas. Diferentes algoritmos pueden resolver el mismo problema, y se estudian independientemente del lenguaje o máquina
+
+### Tipos de casos analizados:
+
+* **Mejor caso:** Mínimo número de pasos (cota inferior, curva verde).
+
+* **Caso promedio:** Número esperado de pasos.
+
+* **Peor caso:** Máximo número de pasos (cota superior, curva roja).
+
+La relevancia radica en evitar algoritmos ineficientes que impacten el rendimiento, especialmente en aplicaciones en tiempo real, según textos como The Art of Computer Programming de Knuth.
+
+
+| Aspecto     | Detalles                 |
+|:------------|:-------------------------|
+| Definición  | Proceso de encontrar complejidad computacional, estimando tiempo y espacio. |
+| Recursos principales    | Tiempo (temporal) y almacenamiento (espacial).      |
+| Casos analizados  | Mejor, promedio, peor; análisis asintótico para grandes entradas. |
+| Ejemplo numérico  | Búsqueda lineal: 28 pasos; binaria: 5 pasos. |
+| Relevancia | Evitar ineficiencias en rendimiento, crítico en aplicaciones en tiempo real. |
+
+***
+
+# TIPOS DE ANÁLISIS
 
 # BIBLIOGRAFIAS
 
