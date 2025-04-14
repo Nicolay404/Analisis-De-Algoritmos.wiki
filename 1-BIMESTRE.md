@@ -1,4 +1,4 @@
-# Qué Es Un Algoritmo?
+# ALGORITMO
 
 Un algoritmo se define como un conjunto de instrucciones o reglas definidas para ejecutar algún cálculo, bien puede ser a mano o frecuentemente a máquina. Transforma un estado inicial y una entrada en un estado final y una solución a través de pasos sucesivos.
 
@@ -45,3 +45,7 @@ Proceso o instrucciones: Esta compuesto por las operaciones lógicas que el algo
 Output o salida: Son los resultados obtenidos luego del proceso
 
 ![image](https://github.com/user-attachments/assets/8454721e-38df-4e67-83e6-b10d8117fa76)
+
+***
+
+# ALGORITMIA
