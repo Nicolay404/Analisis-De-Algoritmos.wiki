@@ -93,16 +93,50 @@ Los tipos de análisis dentro del análisis de algoritmos incluyen:
 
 * **Análisis asintótico:** Estudia comportamiento para entradas grandes, usando notaciones como O, ω, θ
 
+***
+
 # ALGORITMIA ELEMENTAL
 
 La algoritmia elemental cubre conceptos básicos y algoritmos simples, como eficiencia, análisis de casos promedio y peor, y operaciones elementales. Incluye algoritmos como búsqueda lineal, binaria y métodos de ordenamiento básicos, ideales para introducción
 
+***
 
+# PRELIMINARES
+
+Los preliminares en algoritmia son los conceptos básicos necesarios, como definición de algoritmo, representación en pseudocódigo o diagramas de flujo, y nociones matemáticas fundamentales. Incluyen análisis del problema, diseño y pruebas
+
+***
+
+# NOTACIÓN
+
+La notación en análisis de algoritmos se refiere principalmente a notación asintótica, usada para describir crecimiento de funciones. Incluye:
+
+* **O grande (O):** Cota superior, como O(n²) para ordenamiento por inserción.
+* **Omega (ω):** Cota inferior, como ω(n) para búsquedas mínimas.
+* **Theta (θ):** Cota ajustada, como θ(n log n) para mergesort.
+
+***
+
+# CONTRADICIÓN
+
+La contradicción es una técnica de demostración que asume lo contrario de una afirmación para mostrar que lleva a un error, usada en matemáticas y ciencias de la computación para probar correctitud. Ejemplo: Asumir que un número es no primo y encontrar factores lleva a contradicción, probando que es primo.
+***
+
+# INDUCIÓN MATEMÁTICA
+
+La inducción matemática prueba afirmaciones para todos los números naturales, con caso base (verdadero para n=1) y paso inductivo (si verdadero para k, también para k+1). Ejemplo: Probar suma de primeros n números es n(n+1)/2.
 
 # BIBLIOGRAFIAS
+
 
 Equipo editorial, Etecé. (2024, 25 noviembre). Algoritmo en Informática - Concepto, partes y ejemplos. Concepto. https://concepto.de/algoritmo-en-informatica/
 
 colaboradores de Wikipedia. (2024b, enero 11). Análisis de algoritmos. Wikipedia, la Enciclopedia Libre. https://es.wikipedia.org/wiki/An%C3%A1lisis_de_algoritmos
+
+Vega, A. (s. f.). TemA2. Algoritmia elemental. Resumen. Scribd. https://es.scribd.com/document/214313367/Tema2-Algoritmia-Elemental-Resumen
+
+colaboradores de Wikipedia. (2024d, diciembre 26). Contradicción. Wikipedia, la Enciclopedia Libre. https://es.wikipedia.org/wiki/Contradicci%C3%B3n
+
+colaboradores de Wikipedia. (2024c, noviembre 5). Inducción matemática. Wikipedia, la Enciclopedia Libre. https://es.wikipedia.org/wiki/Inducci%C3%B3n_matem%C3%A1tica
 
 
