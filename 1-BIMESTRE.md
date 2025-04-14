@@ -49,3 +49,11 @@ Output o salida: Son los resultados obtenidos luego del proceso
 ***
 
 # ALGORITMIA
+
+La algoritmia es la disciplina que estudia los algoritmos, enfocándose en su diseño, análisis y aplicación. Es el campo que explora cómo crear procedimientos eficientes para resolver problemas, siendo fundamental en ciencias de la computación.
+
+
+
+# BIBLIOGRAFIAS
+
+Equipo editorial, Etecé. (2024, 25 noviembre). Algoritmo en Informática - Concepto, partes y ejemplos. Concepto. https://concepto.de/algoritmo-en-informatica/
