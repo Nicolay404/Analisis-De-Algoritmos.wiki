@@ -1,1 +1,45 @@
 # Qué Es Un Algoritmo?
+
+Un algoritmo se define como un conjunto de instrucciones o reglas definidas para ejecutar algún cálculo, bien puede ser a mano o frecuentemente a máquina. Transforma un estado inicial y una entrada en un estado final y una solución a través de pasos sucesivos.
+
+Cuando se utiliza un algoritmo para calcular la respuesta de un problema concreto, lo normal es suponer que las reglas nos darán, si se aplican correctamente, la respuesta correcta. Por ejemplo, una acción simple y cotidiana como encender la luz de la habitación puede describirse como un conjunto ordenado de pasos, como son:
+
+> 1)
+
+> ¿La luz está apagada?
+
+> **NO:** FIN
+
+> **SÍ:** ve al paso 2
+
+> 2)
+
+> Presiona el interruptor y vuelve al paso 1.
+
+Hoy en dia, la presencia o existencia de los algoritmos ha sido de mucha utilidad para la automatización digital. Los algortimos muy complejos y especializados controlan funcionamiento como de las redes sociales y el internet en general; así mismo también se usa en matemáticas y en la lógica, entre otras disciplinas.
+
+### CARACTERÍSTICAS
+
+Los algoritmos por lo general tienen las siguientes características
+
+* **Secuenciales:** Deben procesarse uno a la vez, comenzando por las primeras instrucciones y avanzando hacías las últimas líneas. 
+
+* **Precisos y específicos:** Las instrucciones deben ser directas, fáciles de seguir y menos generales posible
+
+* **Ordenados:** Deben leerse en un orden específico para que tengan sentido.
+
+* **Finitos:** Tienen un inicio y un fin determinados
+
+* **Definidos:** Un mismo algoritmo debe dar siempre los mismos resultados si es alimentado por los mismos elementos. 
+
+### PARTES DE UN ALGORITMO
+
+Los algoritmos tienen una estructura fija, que se componen de las siguientes partes:
+
+Input o entrada: Contiene las instrucciones iniciales
+
+Proceso o instrucciones: Esta compuesto por las operaciones lógicas que el algoritmo ejecutará después del input
+
+Output o salida: Son los resultados obtenidos luego del proceso
+
+![image](https://github.com/user-attachments/assets/8454721e-38df-4e67-83e6-b10d8117fa76)
