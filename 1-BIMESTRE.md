@@ -12,7 +12,7 @@ Cuando se utiliza un algoritmo para calcular la respuesta de un problema concret
 
 > **SÍ:** ve al paso 2
 
-> ---------------------
+> --------
 
 > Presiona el interruptor y vuelve al paso 1.
 
@@ -83,6 +83,26 @@ La relevancia radica en evitar algoritmos ineficientes que impacten el rendimien
 
 # TIPOS DE ANÁLISIS
 
+Los tipos de análisis dentro del análisis de algoritmos incluyen:
+
+* **Complejidad temporal:** Mide el tiempo de ejecución en función del tamaño de la entrada, como contar pasos en un algoritmo de ordenamiento.
+
+* **Complejidad espacial:** Evalúa el espacio de memoria usado, como el almacenamiento para variables en un programa.
+
+* **Análisis de correctitud:** Verifica que el algoritmo produce la salida correcta para todas las entradas, esencial para garantizar fiabilidad.
+
+* **Análisis asintótico:** Estudia comportamiento para entradas grandes, usando notaciones como O, ω, θ
+
+# ALGORITMIA ELEMENTAL
+
+La algoritmia elemental cubre conceptos básicos y algoritmos simples, como eficiencia, análisis de casos promedio y peor, y operaciones elementales. Incluye algoritmos como búsqueda lineal, binaria y métodos de ordenamiento básicos, ideales para introducción
+
+
+
 # BIBLIOGRAFIAS
 
 Equipo editorial, Etecé. (2024, 25 noviembre). Algoritmo en Informática - Concepto, partes y ejemplos. Concepto. https://concepto.de/algoritmo-en-informatica/
+
+colaboradores de Wikipedia. (2024b, enero 11). Análisis de algoritmos. Wikipedia, la Enciclopedia Libre. https://es.wikipedia.org/wiki/An%C3%A1lisis_de_algoritmos
+
+
