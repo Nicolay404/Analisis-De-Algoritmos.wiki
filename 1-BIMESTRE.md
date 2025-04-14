@@ -4,7 +4,7 @@ Un algoritmo se define como un conjunto de instrucciones o reglas definidas para
 
 Cuando se utiliza un algoritmo para calcular la respuesta de un problema concreto, lo normal es suponer que las reglas nos darán, si se aplican correctamente, la respuesta correcta. Por ejemplo, una acción simple y cotidiana como encender la luz de la habitación puede describirse como un conjunto ordenado de pasos, como son:
 
-> 1)
+> ######################
 
 > ¿La luz está apagada?
 
@@ -12,9 +12,11 @@ Cuando se utiliza un algoritmo para calcular la respuesta de un problema concret
 
 > **SÍ:** ve al paso 2
 
-> 2)
+> ---------------------
 
 > Presiona el interruptor y vuelve al paso 1.
+
+> ######################
 
 Hoy en dia, la presencia o existencia de los algoritmos ha sido de mucha utilidad para la automatización digital. Los algortimos muy complejos y especializados controlan funcionamiento como de las redes sociales y el internet en general; así mismo también se usa en matemáticas y en la lógica, entre otras disciplinas.
 
