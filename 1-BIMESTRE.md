@@ -37,7 +37,8 @@
       <li><strong>⚙️ Proceso:</strong> Operaciones lógicas.</li>
       <li><strong>📤 Salida (Output):</strong> Resultados finales.</li>
     </ul>
-    <img src="https://github.com/user-attachments/assets/8454721e-38df-4e67-83e6-b10d8117fa76" alt="Partes del algoritmo" width=600>
+<p align="center">  <img src="https://github.com/user-attachments/assets/8454721e-38df-4e67-83e6-b10d8117fa76" alt="Partes del algoritmo" width=600></p>
+
   </section>
 
   <section>
@@ -45,7 +46,8 @@
     <p>
       La <strong>algoritmia</strong> estudia los algoritmos, enfocándose en su diseño, análisis y aplicación para resolver problemas de manera eficiente. Es una disciplina clave en informática que busca optimizar recursos computacionales.
     </p>
-    <img src="https://github.com/user-attachments/assets/9020c530-f3e6-4f66-a0d6-f31eaa4123db" alt="Algoritmia"  width=600>
+  <p align="center"> 
+  <img src="https://github.com/user-attachments/assets/9020c530-f3e6-4f66-a0d6-f31eaa4123db" alt="Algoritmia"  width=600> </p>
   </section>
 
   <section>
@@ -117,7 +119,7 @@ Este análisis es relevante porque permite **optimizar el rendimiento** de los a
       <li><strong>Omega (ω):</strong> Cota inferior. Indica el mejor caso de crecimiento. Ejemplo: ω(n) para un algoritmo que al menos recorre una lista una vez.</li>
       <li><strong>Theta (θ):</strong> Cota ajustada. Describe un crecimiento exacto, combinando O y ω. Ejemplo: θ(n log n) para algoritmos como Quicksort en el caso promedio.</li>
     </ul>
-    <img src="https://i.ytimg.com/vi/Qui-iOPdhLI/maxresdefault.jpg" alt="Notación asintótica" width=600>
+   <p align="center">  <img src="https://i.ytimg.com/vi/Qui-iOPdhLI/maxresdefault.jpg" alt="Notación asintótica" width=600> </p>
   </section>
 
   <section>
