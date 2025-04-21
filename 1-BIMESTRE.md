@@ -107,7 +107,7 @@ Los preliminares en algoritmia son los conceptos básicos necesarios, como defin
 
 ***
 
-# 1.2 NOTACIÓN
+# 1.1.1 NOTACIÓN
 
 La notación en análisis de algoritmos se refiere principalmente a notación asintótica, usada para describir crecimiento de funciones. Incluye:
 
@@ -119,14 +119,54 @@ La notación en análisis de algoritmos se refiere principalmente a notación as
 
 ***
 
-# 1.3 CONTRADICIÓN
+# 1.1.2 CONTRADICIÓN
 
 La contradicción es una técnica de demostración que asume lo contrario de una afirmación para mostrar que lleva a un error, usada en matemáticas y ciencias de la computación para probar correctitud. Ejemplo: Asumir que un número es no primo y encontrar factores lleva a contradicción, probando que es primo.
 ***
 
-# 1.4 INDUCIÓN MATEMÁTICA
+# 1.1.3 INDUCIÓN MATEMÁTICA
 
 La inducción matemática prueba afirmaciones para todos los números naturales, con caso base (verdadero para n=1) y paso inductivo (si verdadero para k, también para k+1). Ejemplo: Probar suma de primeros n números es n(n+1)/2.
+
+
+***
+
+# 1.2 EFICIENCIA DE LOS ALGORITMOS
+
+Se refiere a qué tan bien se utiliza los recursos computacionales para resolver un problema, principalmente en términos de tiempo de ejecución y uso de memoria. Un algoritmo eficiente es aquel que cumple su función con el menor consumo posible de estos recursos, optimizando tanto la rapidez como el espacio requerido para su ejecución.
+
+Conceptos clave sobre eficiencia
+
+* **Tiempo de ejecución:** Se mide generalmente contando el número de operaciones elementales que realiza el algoritmo en función del tamaño de la entrada. Esto permite estimar cuánto tiempo tomará resolver un problema con diferentes volúmenes de datos
+
+* **Uso de memoria:** Se refiere a la cantidad de espacio en memoria que el algoritmo necesita para funcionar, incluyendo variables, estructuras de datos, y almacenamiento temporal. 
+
+* **Complejidad computacional:** Es una forma de expresar la eficiencia en términos matemáticos, usando notaciones asintóticas (O, Θ, Ω) que describen cómo crece el tiempo o espacio requerido conforme aumenta el tamaño de la entrada
+
+**Puede ser:**
+
+_Teórico: Se determina matemáticamente la cantidad de recursos que el algoritmo utilizará, sin necesidad de implementarlo._
+
+_Empírico: Se mide el tiempo y espacio consumidos al ejecutar el algoritmo en un computador con datos de prueba_
+
+
+# 1.3 CASO MEDIO 
+
+Describe el comportamiento esperado del algoritmo cuando se enfrenta a una entrada "típica", es decir, sin un patrón especial que favorezca o perjudique su desempeño.
+
+* El caso promedio considera una distribución de probabilidad sobre todas las posibles entradas de tamaño n.
+
+* Se define una variable aleatoria Xn que representa el tiempo de ejecución del algoritmo para una entrada específica w de tamaño n.
+
+**Importancia**
+
+* Proporciona una medida más realista del rendimiento del algoritmo en situaciones comunes, en contraste con el caso peor (más pesimista) o el caso mejor (más optimista)
+
+* Es útil para entender cómo se comportará el algoritmo en la práctica, cuando las entradas no siguen un patrón extremo.
+
+**--> Ejemplo:**
+
+En algoritmos de ordenamiento como la inserción directa, el caso promedio se refiere a la situación en la que los datos están desordenados sin un patrón particular, y el análisis del número esperado de comparaciones y movimientos se realiza bajo esta suposición
 
 # BIBLIOGRAFIAS
 
@@ -141,4 +181,6 @@ colaboradores de Wikipedia. (2024d, diciembre 26). Contradicción. Wikipedia, la
 
 colaboradores de Wikipedia. (2024c, noviembre 5). Inducción matemática. Wikipedia, la Enciclopedia Libre. https://es.wikipedia.org/wiki/Inducci%C3%B3n_matem%C3%A1tica
 
+colaboradores de Wikipedia. (2022, 6 diciembre). Casos peor, mejor y promedio. Wikipedia, la Enciclopedia Libre. https://es.wikipedia.org/wiki/Casos_peor,_mejor_y_promedio
 
+colaboradores de Wikipedia. (2025, 29 enero). Eficiencia algorítmica. Wikipedia, la Enciclopedia Libre. https://es.wikipedia.org/wiki/Eficiencia_algor%C3%ADtmica
