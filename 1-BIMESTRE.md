@@ -95,19 +95,19 @@ Los tipos de análisis dentro del análisis de algoritmos incluyen:
 
 ***
 
-# ALGORITMIA ELEMENTAL
+# 1 ALGORITMIA ELEMENTAL
 
 La algoritmia elemental cubre conceptos básicos y algoritmos simples, como eficiencia, análisis de casos promedio y peor, y operaciones elementales. Incluye algoritmos como búsqueda lineal, binaria y métodos de ordenamiento básicos, ideales para introducción
 
 ***
 
-# PRELIMINARES
+# 1.1 PRELIMINARES
 
 Los preliminares en algoritmia son los conceptos básicos necesarios, como definición de algoritmo, representación en pseudocódigo o diagramas de flujo, y nociones matemáticas fundamentales. Incluyen análisis del problema, diseño y pruebas
 
 ***
 
-# NOTACIÓN
+# 1.2 NOTACIÓN
 
 La notación en análisis de algoritmos se refiere principalmente a notación asintótica, usada para describir crecimiento de funciones. Incluye:
 
@@ -115,14 +115,16 @@ La notación en análisis de algoritmos se refiere principalmente a notación as
 * **Omega (ω):** Cota inferior, como ω(n) para búsquedas mínimas.
 * **Theta (θ):** Cota ajustada, como θ(n log n) para mergesort.
 
+![Notacion de Algoritmo](https://i.ytimg.com/vi/Qui-iOPdhLI/maxresdefault.jpg)
+
 ***
 
-# CONTRADICIÓN
+# 1.3 CONTRADICIÓN
 
 La contradicción es una técnica de demostración que asume lo contrario de una afirmación para mostrar que lleva a un error, usada en matemáticas y ciencias de la computación para probar correctitud. Ejemplo: Asumir que un número es no primo y encontrar factores lleva a contradicción, probando que es primo.
 ***
 
-# INDUCIÓN MATEMÁTICA
+# 1.4 INDUCIÓN MATEMÁTICA
 
 La inducción matemática prueba afirmaciones para todos los números naturales, con caso base (verdadero para n=1) y paso inductivo (si verdadero para k, también para k+1). Ejemplo: Probar suma de primeros n números es n(n+1)/2.
 
