@@ -1,4 +1,4 @@
-<h1 align="center">👻 ANÁLISIS DE ALGORITMOS 👻</h1>
+<h1 align="center">👻 ANÁLISIS DE ALGORITMOS <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1></h1> 
 
 <h3><strong>Nombre:</strong> <em>Diego Nicolay Jiménez Carrión - 💎</em></h3>
 
